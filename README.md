@@ -2,6 +2,8 @@
 
 > **Gemini 3.7 Flash**（TryAllAPI 模型 ID：`gemini-3.7-flash`）是 GA 正式可用的多模态主力模型，面向代码开发与 AI 智能体场景，支持可配置思考深度，具备百万 Token 上下文，兼容图文音视频输入，工具调用与多步骤任务能力突出，适合大规模生产业务调用。价格接口标签为「对话、识图、工具」。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-10-30（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `gemini-3.7-flash` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.7-flash.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** Gemini 3.7 Flash · gemini-3.7-flash · TryAllAPI · OpenAI 兼容 · gemini · `/v1/chat/completions` · Google
 
 ---
@@ -204,6 +206,7 @@ TryAllAPI 上是 **`gemini-3.7-flash`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · gemini-3.7-flash](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.7-flash.html) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-10-30（北京），以页面实时为准。
